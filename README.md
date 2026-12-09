@@ -1,22 +1,22 @@
 
 
 
-<h2 align="center">💻 About Me</h2>
-
+<h2 align="left">💻 About Me</h2>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Passionate+Developer;C%2B%2B+Programmer;HTML+%7C+CSS+Developer;Always+Learning+%26+Building" />
 </p>
+- 🎓 Diploma in Information Technology (DIT)
+- 🌱 Currently learning C++ Programming
+- 💻 Interested in Software Development
+- 🧠 Developing logical thinking and problem-solving skills
+- 🚀 Focused on continuous learning and practical experience
 
 
 
 
 
 
-## 🛠️ Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,perline=9" />
-</p>
 
 
 ## 🏆 My Developer Achievements
@@ -40,18 +40,19 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=120&section=footer" width="100%" />
 </div>
 
-## 👨‍💻 About Me
+## 🛠️ Technologies & Tools
 
-- 🎓 Diploma in Information Technology (DIT)
-- 🌱 Currently learning C++ Programming
-- 💻 Interested in Software Development
-- 🧠 Developing logical thinking and problem-solving skills
-- 🚀 Focused on continuous learning and practical experience
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,perline=9" />
+</p>
+
 
 ## 📚 Currently Learning
 
 I'm currently focusing on C++ programming and strengthening my understanding of programming fundamentals, logic building, and problem-solving through practical implementation.
 ## 🤝 Connect With Me
+
+
 
 <p align="center">
   <a href="https://github.com/mamziang">
@@ -70,17 +71,16 @@ I'm currently focusing on C++ programming and strengthening my understanding of 
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
   </a>
 </p>
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=500&color=00D9FF&center=true&vCenter=true&width=650&lines=%F0%9F%95%BA+Mode+Activated!;%F0%9F%92%83+Keep+Moving...;%F0%9F%95%BA+Code+%E2%80%A2+%E2%80%A2+Repeat;%F0%9F%9A%80+Never+Stop+Growing!" alt="Dancing typing animation" />
-</p>
 
 
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=500&color=00D9FF&center=true&vCenter=true&width=650&lines=%F0%9F%95%BA+Mode+Activated!;%F0%9F%92%83+Keep+Moving...;%F0%9F%95%BA+Code+%E2%80%A2+%E2%80%A2+Repeat;%F0%9F%9A%80+Never+Stop+Growing!" alt="Dancing typing animation" />
 </p>
