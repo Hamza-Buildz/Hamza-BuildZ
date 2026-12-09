@@ -3,7 +3,7 @@
 
 <h2 align="left">💻 About Me</h2>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Passionate+Developer;C%2B%2B+Programmer;HTML+%7C+CSS+Developer;Always+Learning+%26+Building" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Passionate+learner;C%2B%2B+learner;HTML+%7C+CSS+learner;Always+Learning+%26+Building" />
 </p>
 - 🎓 Diploma in Information Technology (DIT)
 - 🌱 Currently learning C++ Programming
